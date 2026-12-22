@@ -80,16 +80,6 @@
 
 /* Desktop (1025px+) */
 @media (min-width: 1025px) {
-    .botao {
-        transform: scale(1);
-        transition: background-color 0.2s ease, transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
-    }
-
-    .botao:hover {
-        background-color: var(--font-color);
-        transform: scale(1);
-    }
-
     header {
     display: grid;
     grid-template-columns: auto 1fr auto;
@@ -156,17 +146,6 @@
     /* Processo em quatro colunas (são 4 passos) */
     #processo > ol {
         grid-template-columns: repeat(4, 1fr);
-    }
-
-    /* Hover sutil nos cards de Serviços e Portfólio */
-    #servicos > ul > li,
-    #portfolio > article {
-        transition: border-color 0.1s ease;
-    }
-
-    #servicos > ul > li:hover,
-    #portfolio > article:hover {
-        border-color: #c5c7ce;
     }
 
 }
