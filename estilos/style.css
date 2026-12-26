@@ -125,9 +125,9 @@ main details p {
 /* Estilo básico só para os cartões ficarem visíveis no exemplo */
 
 .escondido {
-  opacity: 0;
-  transform: translateY(50px); /* Joga o elemento 100px para baixo */
-  transition: all 0.8s ease-out; /* Define a duração e a suavidade da animação */
+  opacity: 0.8;
+  transform: translateY(6px); /* Joga o elemento 6px para baixo */
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out; /* Define a duração e a suavidade da animação */
 }
 
 .mostrar {
